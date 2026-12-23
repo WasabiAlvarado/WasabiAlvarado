@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi everyone, I'm WasabiAlvarado 🍵
 
-<!--
-**WasabiAlvarado/WasabiAlvarado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · speaks Ukrainian
 
-Here are some ideas to get you started:
+- 🗣️ Native Greek, fluent Ukrainian
+- 💬 Ask me about CSS
+- 🔭 Currently building a bot for personal use
+- distributed systems
+- automation
+- developer tooling
+- 🔨 Building a small CLI tool
+- 🧪 Exploring self-hosting
+- `Python & Django`
+- `HTML & CSS`
+- `Zig`
+- `Elixir`
+- `Java`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Feel free to reach out if something here resonates._
